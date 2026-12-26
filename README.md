@@ -136,6 +136,4 @@ Built By
 
 Fx Trader Hub
 
-Building towards a unified AI financial research environment.
-- [ ] XAUUSD intelligence engine
-- [ ] NASDAQ-100 intelligence engine
+Building towards a unified AI financial research environment
